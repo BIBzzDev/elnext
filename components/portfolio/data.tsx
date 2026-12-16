@@ -38,43 +38,47 @@ export const teknologi = [
 export const proyek = [
   {
     nomor: "01",
-    judul: "ELoker",
+    judul: "EL-zard",
     deskripsi:
-      "Bot WhatsApp yang mengumpulkan informasi lowongan pekerjaan di wilayah Ciayumajakuning dan membagikannya kepada komunitas pencari kerja.",
-    status: "Dalam Pengembangan",
-    Ikon: IkonRobot,
+      "Website company profile EL Zard Digital dengan katalog produk, halaman detail, dan formulir kontak berbasis Laravel.",
+    status: "Selesai",
+    Ikon: IkonKode,
     cahaya: "from-sky-500/25",
     aksen: "text-sky-400",
+    link: "https://github.com/BIBzzDev/EL-zard",
   },
   {
     nomor: "02",
-    judul: "EL AI",
+    judul: "EL-tools",
     deskripsi:
-      "Eksperimen pribadi untuk membangun model kecerdasan buatan berbahasa Indonesia melalui riset dan pengembangan mandiri.",
-    status: "Riset & Pengembangan",
-    Ikon: IkonAI,
+      "Platform web serbaguna yang menghadirkan berbagai fitur berbasis AI, generator gambar, dan pengunduh video dalam satu tempat.",
+    status: "Dalam Pengembangan",
+    Ikon: IkonAlat,
     cahaya: "from-violet-500/25",
     aksen: "text-violet-400",
+    link: "https://github.com/BIBzzDev/EL-tools",
   },
   {
     nomor: "03",
-    judul: "Perpustakaan Digital",
+    judul: "EL-ai",
     deskripsi:
-      "Platform perpustakaan digital untuk mengelola, menyimpan, dan menampilkan berbagai informasi buku secara praktis.",
-    status: "Selesai",
-    Ikon: IkonBuku,
+      "Aplikasi berbasis kecerdasan buatan (AI) yang dirancang untuk menghadirkan pengalaman interaksi digital yang cerdas, praktis, dan modern.",
+    status: "Riset & Pengembangan",
+    Ikon: IkonAI,
     cahaya: "from-emerald-500/25",
     aksen: "text-emerald-400",
+    link: "https://github.com/BIBzzDev/EL_ai",
   },
   {
     nomor: "04",
-    judul: "Web Tools",
+    judul: "EL-store",
     deskripsi:
-      "Kumpulan berbagai alat berbasis web untuk mengunduh media dan melakukan pengolahan gambar secara praktis.",
+      "Website toko online modern yang dirancang untuk memudahkan pengguna menjelajahi produk dan melakukan aktivitas belanja secara digital.",
     status: "Dalam Pengembangan",
-    Ikon: IkonAlat,
+    Ikon: IkonLapisan,
     cahaya: "from-amber-500/25",
     aksen: "text-amber-400",
+    link: "https://github.com/BIBzzDev/EL-store",
   },
 ];
 
