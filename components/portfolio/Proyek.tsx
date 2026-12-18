@@ -38,8 +38,8 @@ function KartuProyek({
         <BentoCard
           name={item.judul}
           description={item.deskripsi}
-          href="#contact"
-          cta="Diskusikan Proyek"
+          href={item.link}
+          cta="Lihat di GitHub"
           Icon={Ikon}
           className="!col-span-1 !h-full !min-h-[22rem] !rounded-[2rem] !border-0 !bg-transparent !shadow-none"
           background={
@@ -92,9 +92,10 @@ export default function BagianProyek() {
           </div>
 
           <p className="max-w-sm text-sm leading-8 text-neutral-500">
-            Kumpulan proyek, eksperimen, dan ide yang sedang
-            saya kembangkan melalui teknologi. Setiap karya
-            memiliki cerita dan tujuan tersendiri.
+            Kumpulan produk digital, platform, dan eksperimen
+            teknologi yang saya kembangkan. Setiap proyek
+            dirancang untuk menghadirkan solusi digital
+            yang fungsional dan bermanfaat.
           </p>
         </div>
 
